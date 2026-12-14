@@ -1,0 +1,10 @@
+out/
+out-test/
+target/
+*.class
+*.log
+*.err
+.DS_Store
+Thumbs.db
+config/sonora.properties
+.env
